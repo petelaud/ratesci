@@ -1508,7 +1508,7 @@ scoretheta <- function(theta,
       A <- N
       B <- N * theta - x
       C_ <- -x2 * theta
-      num <- (-B + sqrt(B^2 - 4 * A * C_))
+      num <- (-B + sqrt(pmax(0, B^2 - 4 * A * C_)))
       p2d <- ifelse(num == 0, 0, num / (2 * A))
       p1d <- p2d + theta
       V <- (p1d / n1 + p2d / n2)

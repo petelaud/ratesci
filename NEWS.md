@@ -1,5 +1,9 @@
 # ratesci (development version)
 
+## Bug fixes
+
+* `scoreci()` fixed for stratified Poisson RD when one stratum has p1 = 0, p2 = 1
+
 # ratesci 1.1.1
 
 ## New features
