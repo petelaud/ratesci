@@ -2,6 +2,11 @@
 
 ## ratesci (development version)
 
+### Bug fixes
+
+- [`scoreci()`](https://petelaud.github.io/ratesci/reference/scoreci.md)
+  fixed for stratified Poisson RD when one stratum has p1 = 0, p2 = 1
+
 ## ratesci 1.1.1
 
 CRAN release: 2026-10-07
